@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PAEC - Un Futuro Sostenible en Nuestras Manos</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+
+   
+
+    <style>
+
+        /* Estilos Generales */
+
+        body {
+
+            font-family: 'Roboto', sans-serif;
+
+            margin: 0;
+
+            padding: 0;
+
+            background-color: #f4f7f6; /* Fondo suave */
+
+            color: #333;
+
+            line-height: 1.6;
+
+        }
+
+
+
+        /* Contenedor Principal */
+
+        .container {
+
+            width: 85%;
+
+            max-width: 1100px;
+
+            margin: 40px auto;
+
+            padding: 20px;
+
+            background-color: #ffffff;
+
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+
+            border-radius: 12px;
+
+        }
+
+
+
+        /* Encabezado */
+
+        header {
+
+            background-color: #2e7a37; /* verde aqua */
+
+            color: #ffffff;
+
+            padding: 20px 0;
+
+            text-align: center;
+
+            border-radius: 10px 10px 0 0;
+
+            margin: -20px -20px 30px -20px;
+
+        }
+
+        header h1 {
+
+            margin: 0;
+
+            font-family: 'Montserrat', sans-serif;
+
+            font-weight: 700;
+
+            font-size: 2.2em;
+
+        }
+
+        header p {
+
+            font-size: 1.1em;
+
+            margin-top: 5px;
+
+        }
+
+
+
+        /* Secciones */
+
+        .section {
+
+            padding: 20px 0;
+
+        }
+
+        .section h2 {
+
+            font-family: 'Montserrat', sans-serif;
+
+            color: #088815; /* Azul más oscuro */
+
+            border-bottom: 3px solid #64b5f6;
+
+            padding-bottom: 5px;
+
+            margin-top: 0;
+
+            font-size: 1.8em;
+
+        }
+
+       
+
+        /* Cajas de Información  */
+
+        .info-grid {
+
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 25px;
+
+            margin-bottom: 30px;
+
+        }
+
+        .info-box {
+
+            background-color: #e3f2fd; /* Fondo para cajas de info */
+
+            padding: 20px;
+
+            border-radius: 8px;
+
+            border-left: 5px solid #4fbfcb;
+
+        }
+
+        .info-box h3 {
+
+            color: #18bb3cb6;
+
+            font-family: 'Montserrat', sans-serif;
+
+            margin-top: 0;
+
+            font-size: 1.3em;
+
+        }
+
+       
+
+        /* Listas de Usos y Características */
+
+        .info-box ul {
+
+            list-style: none;
+
+            padding-left: 0;
+
+        }
+
+        .info-box ul li {
+
+            background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%231a73e8' width='18px' height='18px'%3E%3Cpath d='M0 0h24v24H0z' fill='none'/%3E%3Cpath d='M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z'/%3E%3C/svg%3E") no-repeat left 5px;
+
+            padding-left: 25px;
+
+            margin-bottom: 10px;
+
+        }
+
+
+
+        /* Causa y Consecuencias */ 
+
+        .causas-consecuencias {
+
+            background-color: hsl(28, 50%, 79%); /* Fondo para advertencias */
+
+            padding: 25px;
+
+            border-radius: 8px;
+
+            border: 1px solid #b01515;
+
+            margin-bottom: 30px;
+
+        }
+
+        .causas-consecuencias h3 {
+
+            color: hsl(21, 87%, 53%); /* rojo para énfasis */
+
+            font-family: 'Montserrat', sans-serif;
+
+            font-size: 1.5em;
+
+        }
+
+
+
+        /* Recomendaciones PAEC */
+
+        .paec-reco {
+
+            background-color: #e8f5e9; /* Fondo para soluciones (rojo) */
+
+            padding: 30px;
+
+            border-radius: 10px;
+
+            border: 2px solid #60cef3;
+
+        }
+
+        .paec-reco h2 {
+
+            color: #0c8a93; /* rojo */
+
+            border-bottom: 3px solid #1781cd;
+
+        }
+
+        .paec-reco ol {
+
+            padding-left: 20px;
+
+        }
+
+        .paec-reco ol li {
+
+            margin-bottom: 15px;
+
+            font-size: 1.1em;
+
+        }
+
+       
+
+        /* Enlace a Instagram */
+
+        .instagram-link {
+
+            text-align: center;
+
+            margin-top: 40px;
+
+        }
+
+        .instagram-link a {
+
+            display: inline-block;
+
+            background-color: #e87fb3; /* Color Instagram/Magenta */
+
+            color: rgb(30, 27, 27);
+
+            padding: 12px 30px;
+
+            text-decoration: none;
+
+            border-radius: 50px;
+
+            font-weight: 700;
+
+            font-family: 'Montserrat', sans-serif;
+
+            transition: background-color 0.3s ease;
+
+        }
+
+        .instagram-link a:hover {
+
+            background-color: #cb8df5; /* Morado en hover */
+
+        }
+
+
+
+        /* Pie de página */
+
+        footer {
+
+            text-align: center;
+
+            margin-top: 50px;
+
+            padding: 20px;
+
+            border-top: 1px solid #ccc;
+
+            font-size: 0.9em;
+
+            color: #666;
+
+        }
+
+
+
+        /* Media Queries para diseño responsivo */
+
+        @media (max-width: 768px) {
+
+            .container {
+
+                width: 95%;
+
+                margin: 20px auto;
+
+            }
+
+            .info-grid {
+
+                grid-template-columns: 1fr; /* Una columna en móviles */
+
+            }
+
+            header h1 {
+
+                font-size: 1.8em;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+
+
+    <div class="container">
+
+       
+
+        <header>
+
+            <h1>PROYECTO PAEC: Un Futuro Sostenible</h1>
+
+            <p>Reduciendo la contaminación por PET y Plástico</p>
+
+        </header>
+
+
+
+        <section class="section">
+
+            <h2>🌍 El PET</h2>
+
+           
+
+            <div class="info-grid">
+
+                <div class="info-box">
+
+                    <h3>¿Qué es el PET? </h3>
+
+                    <p>El PET (Polietileno Tereftalato) es un tipo de plástico termoplástico, **transparente y ligero**. Se obtiene a partir de una reacción entre ácido tereftálico y etilenglicol.</p>
+                       <img src="pet.jpg" alt="plastico" width="550" height="360">
+                   
+
+                    <h4>Usos principales:</h4>
+
+                    <ul>
+
+                        <li>**Envases:** Material más usado para fabricar botellas de agua, refrescos, aceites y otros alimentos.</li>
+
+                        <li>**Fibras Textiles:** Se utiliza en la producción de ropa polar, toallas y alfombras.</li>
+
+                        <li>**Películas y Láminas:** Sirve para hacer envolturas de alimentos y recubrimientos protectores.</li>
+
+                    </ul>
+
+
+
+                    <h4>Características:</h4>
+
+                    <ul>
+
+                        <li>**Resistente:** Es duro, rígido y soporta bien los golpes y productos químicos.</li>
+
+                        <li>**Reciclable:** Puede reutilizarse al 100%, transformándose en nuevos productos. El PET reciclado se convierte en un material versátil para fabricar una amplia gama de productos, incluyendo ropa, cobijas y alfombras.</li>
+
+                    </ul>
+
+                </div>
+
+               
+
+                <div class="info-box">
+
+                    <h3>Reflexión: Nuestro Rol y Responsabilidad</h3>
+
+                   <p>El PET está muy presente en nuestra vida cotidiana, pero representa un gran reto ambiental.</p>
+
+                    <p>Su uso responsable y el reciclaje son fundamentales para evitar la contaminación de suelos, ríos y mares, y para proteger la salud de personas y animales.</p>
+
+                    <p>Cuidar el planeta empieza con **pequeños actos de conciencia en nuestro día a día**, como separar, aplastar y depositar correctamente las botellas para darles una segunda vida.</p>
+                      <img src="responsabilidad.jpg" alt=".." width="350" height="250">
+
+                </div>
+
+            </div>
+
+           
+
+            <div class="causas-consecuencias">
+
+                <h3>⚠️ Consecuencias del Mal Manejo del PET</h3>
+
+               
+
+                <p>El manejo inadecuado del PET causa **contaminación ambiental severa en tierra y agua*.</p>
+                  <img src="conta.jpg" alt="plato" width="250" height="150">
+
+               
+
+                <ul>
+
+                    <li>**Contaminación:** La mala disposición en suelos, ríos y mares causa la asfixia de la fauna y degrada el suelo.</li>
+
+                    <li>**Riesgos para la salud:** Puede liberar toxinas al reutilizarse con líquidos calientes o ácidos, o al dejar las botellas al sol.</li>
+                     <img src="salud.jpg" alt="plato" width="250" height="150">
+
+                    <li>**Crisis Climática:** Contribuye a la crisis climática y a la saturación de rellenos sanitarios.</li>
+                    <img src="clima.jpg" alt="clima contaminado" width="350" height="150">
+
+
+                </ul>
+
+            </div>
+
+        </section>
+
+
+
+        <section class="section paec-reco">
+
+            <h2>💚 Recomendaciones PAEC: El Cambio Empieza en la UAEMéx</h2>
+
+            <p>El objetivo de nuestro proyecto AULA ESCUELA COMUNIDAD (PAEC) es reducir al mínimo la contaminación por PET y plástico, implicando a todos los módulos y la vida diaria.</p>
+
+           
+
+            <ol>
+
+                <li>**Reduce el consumo:** Lleva tu termo reutilizable para el agua o café. Piensa críticamente en el consumismo que promueve la cultura del "usar y tirar".</li>
+
+                <li>**Reutiliza inteligentemente:** Dale una segunda vida a las botellas de plástico, pero **no las uses con líquidos calientes o ácidos**, ya que pueden liberar sustancias dañinas. Úsalas para almacenar semillas, material de oficina o como macetas pequeñas.</li>
+
+                <li>**Separa correctamente:** El PET debe separarse de otros residuos. Asegúrate de depositar las botellas en los contenedores de reciclaje de la UAP/Preparatoria.</li>
+
+                <li>**Ahorra espacio:** Aplastar la botella y colocarle la tapa ayuda a reducir su tamaño y facilita el transporte a los centros de reciclaje.</li>
+  <img src="UAEM.jpg" alt="escuela" width="450" height="250">
+            </ol>
+
+        </section>
+
+       
+
+        <div class="instagram-link">
+
+            <h2>Síguenos en Instagram</h2>
+
+            <p>Para más información y actualizaciones de nuestro proyecto:</p>
+              <img src="follow.webp" alt="seguir" width="70" height="70">
+
+            <a href="https://www.instagram.com/paec.equipo5_" target="_blank">
+
+                Ir al Perfil de Instagram @paec.equipo5_
+
+            </a>
+
+        </div>
+
+
+
+        <footer>
+
+            <p>&copy; 2025 Proyecto PAEC - Alumnos de Prepa 1 UAEMéx. Información recopilada para el desarrollo del proyecto AULA ESCUELA COMUNIDAD.</p>
+
+        </footer>
+
+
+
+    </div>
+
+
+
+</body>
+
+</html> 
